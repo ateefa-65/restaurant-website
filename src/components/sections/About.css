@@ -1,0 +1,127 @@
+.about-section {
+  padding: 80px 8%;
+  background: #fff8ed;
+}
+
+
+.about-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+
+/* Text */
+
+.about-text {
+  flex: 1;
+}
+
+
+.about-text h2 {
+  font-size: 3rem;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+
+.about-text h2 span {
+  color: #ffb703;
+}
+
+
+.about-text p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  font-size: 1.05rem;
+}
+
+
+.about-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 35px;
+  background: #ffb703;
+  color: #111;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+
+.about-btn:hover {
+  background: #fb8500;
+  transform: translateY(-3px);
+}
+
+
+/* Stats Cards */
+
+.about-card {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+
+.card-content {
+  background: #111;
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+  border-radius: 15px;
+  transition: .3s;
+}
+
+
+.card-content:hover {
+  transform: translateY(-10px);
+  background: #ffb703;
+  color: #111;
+}
+
+
+.card-content h3 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+
+/* Responsive */
+
+@media(max-width:900px){
+
+  .about-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+
+  .about-card {
+    width: 100%;
+  }
+
+}
+
+
+@media(max-width:600px){
+
+  .about-section {
+    padding: 50px 5%;
+  }
+
+
+  .about-text h2 {
+    font-size: 2.2rem;
+  }
+
+
+  .about-card {
+    grid-template-columns: 1fr;
+  }
+
+}
